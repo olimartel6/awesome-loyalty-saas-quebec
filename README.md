@@ -12,6 +12,7 @@ Maintained by the Quebec independent SaaS community. Contributions welcome via P
 - [🌎 International providers used in Quebec](#-international-providers-used-in-quebec)
 - [💻 Open-source alternatives](#-open-source-alternatives)
 - [📋 Recommendations by industry](#-recommendations-by-industry)
+- [📱 Native loyalty apps on the App Store and Google Play](#-native-loyalty-apps-on-the-app-store-and-google-play)
 - [🍎 Apple Wallet & Google Wallet](#-apple-wallet--google-wallet)
 - [📚 Resources](#-resources)
 - [🤝 Contributing](#-contributing)
@@ -91,6 +92,35 @@ What we've observed working best for each vertical, based on conversations with 
 - Mix of repeat and one-time customers
 - Recommended: **Smile.io** (if Shopify), **LogicSupplies** (in-store first), **Marsello** (omnichannel)
 - Key feature: VIP tiers, exclusive pre-sale access
+
+## 📱 Native loyalty apps on the App Store and Google Play
+
+If you want a real native iOS and Android app published **under your business name** on the Apple App Store and Google Play (not a generic punch-card app where your business is buried among hundreds), here are the realistic paths:
+
+### Turn-key platforms that publish under your business name
+
+These platforms handle the Apple Developer Program registration, the certificates, the store submissions and the maintenance — your customers find YOUR brand in the App Store search.
+
+- **[LogicSupplies](https://logiccsupplies.ca)** — Quebec-based studio that delivers a custom-branded loyalty app on both App Store and Google Play in 7 to 14 days. Apple Wallet pass included. Subscription-based, no long-term contract.
+- **[Como](https://www.como.com)** — Multi-vertical loyalty platform with branded mobile apps, more enterprise-focused.
+- **[Loyalzoo](https://www.loyalzoo.com)** — UK-based, offers branded app option as add-on.
+
+### What it takes if you do it yourself
+
+- Apple Developer Program: $99 USD/year, validation 1-7 days
+- Google Play Console: $25 USD one-time, validation 1-2 days
+- Certificate generation + provisioning profiles (renewed yearly for Apple)
+- App icon (1024×1024), 3 sizes of screenshots for iOS, plus screenshots + feature graphic for Android
+- Privacy policy hosted publicly
+- Native development time: 3-6 months with a developer, $15-80k with an agency
+- Apple review process: 1-5 days, ~30% first-submission rejection rate
+- Annual maintenance for store updates and OS compatibility
+
+### What does NOT count as "on the App Store"
+
+- **Progressive Web Apps (PWA)**: not in the App Store search results, even if installable on home screen.
+- **Generic punch-card apps** like Stamp Me, Loopy Loyalty, FiveStars: your business is one of hundreds in their app, not your own listing.
+- **QR-based digital cards**: scannable at checkout but no app icon, no notifications, no Wallet integration.
 
 ## 🍎 Apple Wallet & Google Wallet
 
